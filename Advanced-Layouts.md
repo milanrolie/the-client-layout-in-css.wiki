@@ -16,18 +16,6 @@
 ## Advanced Layout 6
 
 
-## Advanced Layout 1
-
-
-## Advanced Layout 1
-
-
-## Advanced Layout 1
-
-
-## Advanced Layout 6
-
-
 ## Advanced Layout 7
 
 
@@ -35,3 +23,7 @@
 
 
 ## Advanced Layout 9
+
+
+
+
