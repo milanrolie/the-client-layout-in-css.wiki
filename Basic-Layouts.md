@@ -15,21 +15,36 @@ Met grid maak je gebruik van "FR" dit staat voor fractions. Hiermee kun je de ru
 
 ## Basic layout 3
 
+Horizontal grids: 2
+Vertical grids: 3
 
 ## Basic layout 4
+
+Horizontal grids: 2
+Vertical grids: 2
 
 
 ## Basic layout 5
 
+Horizontal grids: 2
+Vertical grids: 3
 
 ## Basic layout 6
 
+Horizontal grids: 3
+Vertical grids: 2
 
 ## Basic layout 7
 
+Horizontal grids: 2
+Vertical grids: 3
 
 ## Basic layout 8
 
+Horizontal grids: 2
+Vertical grids: 3
 
 ## Basic layout 9
 
+Horizontal grids: 3
+Vertical grids: 3
